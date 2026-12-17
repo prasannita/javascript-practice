@@ -1,14 +1,48 @@
 # javascript-practice
-Difference between let & var keyword -->
-1. we cannot re-declare let keyword whereas we can re-declare var keyword, i.e., 
-let c = 13;
-console.log (c);---> it will print 13 
-let c = "Supu" ;
-console.log (c) --> it will give error as "IDENTIFIER 'C' has already been declared" .
-but with var above code will run without any error i.e.,
-var c = 10;
-console.log (c); --> it will print 10.
-var c = "Prasu" ;
-console.log (c); --> it will print Prasu .
-2. re-assigning is allowed with let keyword.
-3. Const--> use when there is no need to re-assign /' re-delare the input in whole programme , var--> can be redeclared /reassigned in programme, let--> only can be reassigned.
+# My JavaScript Learning Journey
+
+My JavaScript learning journey – concepts, practice programs, notes, and mini projects.
+
+## Topics Covered
+
+### 1. Variables
+
+#### Difference between `let` and `var`
+
+1. **Redeclaration**
+   - `let` does not allow redeclaring a variable in the same scope.
+   - `var` allows redeclaring a variable.
+
+   Example using `let`:
+   ```js
+   let c = 13;
+   console.log(c);
+
+   let c = "Supu"; // Error: Identifier 'c' has already been declared
+   ```
+
+   Example using `var`:
+   ```js
+   var c = 10;
+   console.log(c);
+
+   var c = "Prasu";
+   console.log(c);
+   ```
+
+2. **Reassignment**
+   - `let` allows reassignment.
+   - `var` also allows reassignment.
+
+3. **Const**
+   - `const` is used when a variable should not be reassigned.
+   - A `const` variable must be initialized when declared.
+
+#### Summary
+
+- `var`: Can be redeclared and reassigned.
+- `let`: Cannot be redeclared in the same scope, but can be reassigned.
+- `const`: Cannot be redeclared or reassigned in the same scope.
+
+More JavaScript concepts and practice programs will be added as I continue learning.
+

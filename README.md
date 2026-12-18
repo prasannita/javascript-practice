@@ -46,3 +46,5 @@ My JavaScript learning journey – concepts, practice programs, notes, and mini 
 
 More JavaScript concepts and practice programs will be added as I continue learning.
 
+- console.log(sum) inside the loop → prints every updated sum.
+- console.log(sum) outside the loop → prints only the final sum.
